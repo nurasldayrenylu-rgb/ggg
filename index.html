@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#fff6f0" />
+    <meta
+      name="description"
+      content="Частный детский сад Uialy balapan — забота, развитие и уют для вашего ребёнка."
+    />
+    <title>Uialy balapan — частный детский сад</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preload" href="images/hero.jpg" as="image" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="#top">Uialy balapan</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Открыть меню"
+        >
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+        <nav class="nav" id="site-nav" aria-label="Основное меню">
+          <ul class="nav__list">
+            <li><a href="#about">О саде</a></li>
+            <li><a href="#gallery">Сад изнутри</a></li>
+            <li><a href="#team">Педагоги</a></li>
+            <li><a href="#contact">Контакты</a></li>
+          </ul>
+        </nav>
+        <a class="btn btn--wa btn--sm header__wa" data-wa-link href="#" rel="noopener noreferrer"
+          >WhatsApp</a
+        >
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__text">
+            <p class="hero__eyebrow">Частный детский сад</p>
+            <h1 class="hero__title">Uialy balapan</h1>
+            <p class="hero__lead">
+              Тёплая атмосфера, внимательные педагоги и безопасная среда для
+              гармоничного роста вашего малыша.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#application">Оставить заявку</a>
+              <a class="btn btn--wa" data-wa-link href="#" rel="noopener noreferrer"
+                >Написать в WhatsApp</a
+              >
+            </div>
+          </div>
+          <figure class="hero__photo">
+            <img
+              class="hero__img"
+              src="images/hero.jpg"
+              width="700"
+              height="520"
+              alt="Светлый игровой зал детского сада с мебелью и игрушками"
+              fetchpriority="high"
+            />
+            <figcaption class="hero__photo-cap">Уютное пространство для игр и занятий</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <h2 class="section__title">О детском саде</h2>
+          <p class="section__intro">
+            «Uialy balapan» — частный сад, где каждый ребёнок чувствует себя
+            уверенно и с интересом познаёт мир.
+          </p>
+          <div class="about-grid">
+            <article class="about-card">
+              <h3>Небольшие группы</h3>
+              <p>
+                Индивидуальный подход и спокойный ритм дня — педагог успевает
+                уделить внимание каждому малышу.
+              </p>
+            </article>
+            <article class="about-card">
+              <h3>Развитие и игры</h3>
+              <p>
+                Творческие занятия, подвижные игры, сенсорика и подготовка к
+                школе в игровой форме.
+              </p>
+            </article>
+            <article class="about-card">
+              <h3>Безопасность</h3>
+              <p>
+                Чистые помещения, видеонаблюдение в группах (по согласованию),
+                сбалансированное питание и режим дня.
+              </p>
+            </article>
+            <article class="about-card">
+              <h3>Для родителей</h3>
+              <p>
+                Открытая связь с воспитателями, фотоотчёты и консультации по
+                вопросам развития и адаптации.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Свои фото: замените файлы в images/ (hero.jpg, gallery-01…06.jpg) или пути в разметке. -->
+      <section class="section section--dark" id="gallery" aria-labelledby="gallery-title">
+        <div class="container">
+          <h2 class="section__title section__title--on-dark" id="gallery-title">
+            Наш сад изнутри
+          </h2>
+          <p class="section__intro section__intro--on-dark">
+            Светлые группы, игровые зоны и уютные уголки — пространство, где
+            детям спокойно и интересно проводить день. Нажмите на снимок, чтобы
+            открыть его крупнее.
+          </p>
+          <div class="gallery-grid">
+            <figure class="gallery-cell gallery-cell--lead">
+              <button
+                type="button"
+                class="gallery-cell__btn"
+                data-lightbox
+                data-src="images/gallery-01.jpg"
+                data-alt="Просторная группа с окнами и детской мебелью"
+              >
+                <img
+                  src="images/gallery-01.jpg"
+                  width="800"
+                  height="600"
+                  alt="Просторная группа с окнами и детской мебелью"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gallery-cell__zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption class="gallery-cell__cap">Групповая комната</figcaption>
+            </figure>
+            <figure class="gallery-cell">
+              <button
+                type="button"
+                class="gallery-cell__btn"
+                data-lightbox
+                data-src="images/gallery-02.jpg"
+                data-alt="Зона творчества и обучения"
+              >
+                <img
+                  src="images/gallery-02.jpg"
+                  width="600"
+                  height="450"
+                  alt="Зона творчества и обучения"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gallery-cell__zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption class="gallery-cell__cap">Зона занятий</figcaption>
+            </figure>
+            <figure class="gallery-cell">
+              <button
+                type="button"
+                class="gallery-cell__btn"
+                data-lightbox
+                data-src="images/gallery-03.jpg"
+                data-alt="Игровая среда для дошкольников"
+              >
+                <img
+                  src="images/gallery-03.jpg"
+                  width="600"
+                  height="450"
+                  alt="Игровая среда для дошкольников"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gallery-cell__zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption class="gallery-cell__cap">Игровая атмосфера</figcaption>
+            </figure>
+            <figure class="gallery-cell">
+              <button
+                type="button"
+                class="gallery-cell__btn"
+                data-lightbox
+                data-src="images/gallery-04.jpg"
+                data-alt="Яркое детское пространство"
+              >
+                <img
+                  src="images/gallery-04.jpg"
+                  width="600"
+                  height="450"
+                  alt="Яркое детское пространство"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gallery-cell__zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption class="gallery-cell__cap">Цвет и безопасность</figcaption>
+            </figure>
+            <figure class="gallery-cell">
+              <button
+                type="button"
+                class="gallery-cell__btn"
+                data-lightbox
+                data-src="images/gallery-05.jpg"
+                data-alt="Уголок с игрушками и мебелью"
+              >
+                <img
+                  src="images/gallery-05.jpg"
+                  width="600"
+                  height="450"
+                  alt="Уголок с игрушками и мебелью"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gallery-cell__zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption class="gallery-cell__cap">Игровой уголок</figcaption>
+            </figure>
+            <figure class="gallery-cell gallery-cell--wide">
+              <button
+                type="button"
+                class="gallery-cell__btn"
+                data-lightbox
+                data-src="images/gallery-06.jpg"
+                data-alt="Общий вид помещения детского сада"
+              >
+                <img
+                  src="images/gallery-06.jpg"
+                  width="1200"
+                  height="500"
+                  alt="Общий вид помещения детского сада"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <span class="gallery-cell__zoom" aria-hidden="true"></span>
+              </button>
+              <figcaption class="gallery-cell__cap">Панорама зала</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tint" id="team">
+        <div class="container">
+          <h2 class="section__title">Наши воспитатели и няни</h2>
+          <p class="section__intro">
+            Команда с педагогическим образованием и любовью к детям. Здесь —
+            ваши реальные фото и тексты (сейчас стоят примеры для вёрстки).
+          </p>
+          <div class="team-grid">
+            <article class="team-card">
+              <div class="team-card__avatar" role="img" aria-label="Фото воспитателя"></div>
+              <h3 class="team-card__name">Айгуль С.</h3>
+              <p class="team-card__role">Старший воспитатель</p>
+              <p class="team-card__bio">
+                Опыт работы с детьми дошкольного возраста, логоритмика и
+                развивающие игры.
+              </p>
+            </article>
+            <article class="team-card">
+              <div class="team-card__avatar" role="img" aria-label="Фото няни"></div>
+              <h3 class="team-card__name">Мария К.</h3>
+              <p class="team-card__role">Воспитатель</p>
+              <p class="team-card__bio">
+                Музыкальные занятия, театрализованная деятельность, помощь в
+                адаптации малышей.
+              </p>
+            </article>
+            <article class="team-card">
+              <div class="team-card__avatar" role="img" aria-label="Фото няни"></div>
+              <h3 class="team-card__name">Дана Т.</h3>
+              <p class="team-card__role">Няня / помощник воспитателя</p>
+              <p class="team-card__bio">
+                Забота о комфорте детей, прогулки, режим дня и поддержка
+                воспитателя в группе.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="application">
+        <div class="container">
+          <h2 class="section__title">Заявка на запись</h2>
+          <p class="section__intro">
+            Заполните форму — мы откроем чат в WhatsApp с уже заполненным
+            текстом заявки. Номер телефона для WhatsApp настраивается в файле
+            <code>config.js</code>.
+          </p>
+          <div class="contact-layout">
+            <form class="form" id="lead-form" novalidate>
+              <label class="form__field">
+                <span class="form__label">Ваше имя *</span>
+                <input
+                  class="form__input"
+                  type="text"
+                  name="parentName"
+                  autocomplete="name"
+                  required
+                  placeholder="Как к вам обращаться"
+                />
+              </label>
+              <label class="form__field">
+                <span class="form__label">Телефон *</span>
+                <input
+                  class="form__input"
+                  type="tel"
+                  name="phone"
+                  autocomplete="tel"
+                  required
+                  placeholder="+7 ..."
+                />
+              </label>
+              <label class="form__field">
+                <span class="form__label">Имя и возраст ребёнка</span>
+                <input
+                  class="form__input"
+                  type="text"
+                  name="child"
+                  placeholder="Например: Али, 3 года"
+                />
+              </label>
+              <label class="form__field">
+                <span class="form__label">Комментарий</span>
+                <textarea
+                  class="form__input form__textarea"
+                  name="message"
+                  rows="4"
+                  placeholder="Удобное время звонка, вопросы по группам..."
+                ></textarea>
+              </label>
+              <button class="btn btn--primary form__submit" type="submit">
+                Отправить заявку в WhatsApp
+              </button>
+              <p class="form__hint" id="form-status" role="status" aria-live="polite"></p>
+            </form>
+            <div class="contact-side" id="contact">
+              <h3 class="contact-side__title">Как нас найти</h3>
+              <p class="contact-side__address" id="map-address">
+                г. Алматы, ул. Примерная, 1
+              </p>
+              <p class="contact-side__note">
+                Адрес для карты задаётся в <code>config.js</code> (переменная
+                <code>SITE_CONFIG.mapQuery</code>).
+              </p>
+              <div class="map-wrap">
+                <iframe
+                  class="map"
+                  title="Карта — расположение детского сада Uialy balapan"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                  src="https://www.google.com/maps?q=Almaty%2C%20Kazakhstan&output=embed"
+                ></iframe>
+              </div>
+              <a class="btn btn--wa btn--block" data-wa-link href="#" rel="noopener noreferrer"
+                >Перейти в WhatsApp</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p class="footer__brand">© Uialy balapan</p>
+        <p class="footer__meta">Частный детский сад</p>
+      </div>
+    </footer>
+
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Просмотр фото"
+      hidden
+    >
+      <div class="lightbox__backdrop" data-lightbox-close tabindex="-1"></div>
+      <figure class="lightbox__figure">
+        <button type="button" class="lightbox__close" data-lightbox-close aria-label="Закрыть">
+          ×
+        </button>
+        <img class="lightbox__img" src="" alt="" width="1600" height="1200" />
+      </figure>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
